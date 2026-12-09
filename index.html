@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Todas mis apps, gratis · Cristian Petre (ia.cristi)</title>
+<meta name="description" content="Lo que he construido con IA fuera del trabajo, gratis y con su código: Léelo, Vigía, Tirón, CertLab, la Ciudad de Claude, TikTok Rápido, Minority y más.">
+<meta name="author" content="Cristian Petre (Nicușor-Marian Petre)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Todas mis apps, gratis">
+<meta property="og:description" content="Lo que he construido con IA fuera del trabajo, gratis y con su código: Léelo, Vigía, Tirón, CertLab, la Ciudad de Claude, TikTok Rápido, Minority y más.">
+<meta property="og:url" content="https://criistii7.github.io/apps/">
+<meta property="og:image" content="https://criistii7.github.io/apps/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="marca/isotipo-color.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Marca";src:url("fuentes/Poppins-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Marca";src:url("fuentes/Poppins-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+:root{--espacio:#1F1F1F;--orbita:#123456;--polvo:#EBD4C1;--supernova:#FE7525;--polvo-60:rgba(235,212,193,.62);--polvo-30:rgba(235,212,193,.3);--polvo-15:rgba(235,212,193,.15);--fuente:"Marca","Poppins","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}
+body{font:500 17px/1.55 var(--fuente);color:var(--polvo);background:linear-gradient(180deg,var(--espacio) 0%,#1a2734 55%,var(--orbita) 100%);background-color:var(--espacio);min-height:100vh}
+a{color:inherit}
+.envoltorio{max-width:1120px;margin:0 auto;padding:0 22px}
+.cabecera{position:relative;overflow:hidden;padding:26px 0 54px;background:radial-gradient(60% 70% at 94% 0%,rgba(254,117,37,.85) 0%,rgba(254,117,37,.36) 42%,rgba(254,117,37,0) 76%),radial-gradient(90% 90% at 0% 115%,rgba(18,52,86,1) 0%,rgba(18,52,86,.5) 45%,rgba(18,52,86,0) 80%),var(--espacio)}
+.grano{position:absolute;inset:0;background:url("marca/grano.png") 0 0/540px auto repeat;mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.cabecera .envoltorio{position:relative}
+.arriba{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px}
+.pildora{display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:19px;background:var(--orbita);color:var(--polvo);font:700 14px/1 var(--fuente);letter-spacing:.1em;text-transform:uppercase}
+.planeta{width:96px;height:auto}
+h1{font:700 clamp(42px,8.4vw,88px)/1.02 var(--fuente);letter-spacing:-.025em;margin:0 0 18px;max-width:920px}
+.clave{color:var(--supernova)}
+.entrada{font-size:clamp(17px,2.2vw,21px);max-width:740px;margin:0 0 16px;text-wrap:pretty}
+.cuenta{font:700 13.5px/1.5 var(--fuente);letter-spacing:.07em;text-transform:uppercase;color:var(--polvo-60);margin:0}
+section{padding:46px 0 6px}
+h2{font:700 clamp(27px,4vw,38px)/1.1 var(--fuente);letter-spacing:-.015em;margin:0 0 6px}
+.nota{margin:0 0 22px;color:var(--polvo-60)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.app{display:flex;flex-direction:column;gap:12px;padding:22px 22px 20px;border-radius:22px;background:rgba(235,212,193,.055);box-shadow:inset 0 0 0 1.5px var(--polvo-15)}
+.app h3{font:700 23px/1.15 var(--fuente);margin:0;letter-spacing:-.01em}
+.app p{margin:0;flex:1;color:rgba(235,212,193,.86);font-size:16px;text-wrap:pretty}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:700 11px/1 var(--fuente);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:99px;background:rgba(18,52,86,.95);color:var(--polvo);box-shadow:inset 0 0 0 1px var(--polvo-15)}
+.botones{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:22px;font:700 15px/1 var(--fuente);text-decoration:none;background:var(--polvo);color:var(--espacio)}
+.btn.sec{background:transparent;color:var(--polvo);box-shadow:inset 0 0 0 1.5px var(--polvo-30)}
+.btn:hover{background:#f3e3d6}.btn.sec:hover{background:transparent;box-shadow:inset 0 0 0 1.5px var(--polvo-60)}
+footer{padding:46px 0 52px;margin-top:46px;border-top:1px solid var(--polvo-15)}
+.pie{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;align-items:center}
+.pie img{height:34px;width:auto}
+.pie p{margin:0;color:var(--polvo-60);font-size:15px;max-width:600px}
+.pie a{color:var(--polvo)}
+</style>
+</head>
+<body>
+<header class="cabecera">
+  <div class="grano"></div>
+  <div class="envoltorio">
+    <div class="arriba"><span class="pildora">Todo gratis</span><img class="planeta" src="marca/isotipo-color.svg" alt=""></div>
+    <h1>todas mis apps, <span class="clave">gratis</span></h1>
+    <p class="entrada">Lo que he ido construyendo con IA fuera del trabajo. Lo hice para mí y lo suelto tal cual: si algo te sirve, úsalo, cámbialo o cópialo.</p>
+    <p class="cuenta">15 proyectos · 7 en el navegador · 8 para el Mac y Claude Code</p>
+  </div>
+</header>
+<main class="envoltorio">
+  <section>
+    <h2>en el navegador</h2>
+    <p class="nota">Las abres y listo.</p>
+    <div class="rejilla">
+      <article class="app"><h3>Léelo</h3><p>Tus audios de WhatsApp, en texto. Se transcriben en tu propio móvil u ordenador, sin subir nada, y el buscador te lleva al minuto en que se dice cada palabra.</p><div class="chips"><span>Móvil y ordenador</span><span>Sin subir nada</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/leelo/" rel="noopener">Abrir</a><a class="btn sec" href="https://github.com/criistii7/leelo" rel="noopener">Código</a></div></article>
+      <article class="app"><h3>Vigía</h3><p>Las novedades de IA que de verdad sirven (plugins, modelos, herramientas gratis), filtradas dos veces al día. En el iPhone se instala como una app.</p><div class="chips"><span>iPhone</span><span>Prototipo</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/vigia/" rel="noopener">Abrir</a></div></article>
+      <article class="app"><h3>Tirón</h3><p>Ranking de creadores y negocios de TikTok e Instagram de 70 países, con sus datos públicos: nota, hora punta y los vídeos que les revientan.</p><div class="chips"><span>Web</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/tiron/" rel="noopener">Abrir</a></div></article>
+      <article class="app"><h3>Qué app te harías</h3><p>Siete mini-apps que me pidió gente por la calle: plan de gimnasio, la uni ordenada, qué ropa vender, cuánto puedes gastar, en qué se te va el dinero, estrenos de PS5 y cine, y qué ponerte.</p><div class="chips"><span>7 apps</span><span>Sin cuentas</span><span>Datos en tu móvil</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/que-app-te-harias/" rel="noopener">Abrir</a><a class="btn sec" href="https://github.com/criistii7/que-app-te-harias" rel="noopener">Código</a></div></article>
+      <article class="app"><h3>RAG del Reglamento de IA</h3><p>Pregúntale al Reglamento europeo de IA: responde con el artículo exacto, comprueba cada cita contra el texto y, si no puede respaldarla, no responde. Python y LangGraph.</p><div class="chips"><span>Demo</span><span>Código abierto</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/rag-reglamento-ia/" rel="noopener">Ver</a><a class="btn sec" href="https://github.com/criistii7/rag-reglamento-ia" rel="noopener">Código</a></div></article>
+      <article class="app"><h3>OpoLab</h3><p>Tests de oposiciones hechos con tu propio temario: subes el PDF y cada pregunta cita la página y la frase de la que sale.</p><div class="chips"><span>Beta gratis</span><span>Con código</span></div><div class="botones"><a class="btn" href="https://opolab-es.netlify.app/?ref=apps" rel="noopener">Pedir código</a></div></article>
+      <article class="app"><h3>CertLab</h3><p>Para prepararte certificaciones de IA: cada pregunta con la página de la guía oficial, repaso espaciado y simulacros. Trae 75 preguntas de Generative AI Leader.</p><div class="chips"><span>Web</span><span>Sin cuentas</span></div><div class="botones"><a class="btn" href="https://criistii7.github.io/certlab/" rel="noopener">Abrir</a><a class="btn sec" href="https://github.com/criistii7/certlab" rel="noopener">Código</a></div></article>
+    </div>
+  </section>
+  <section>
+    <h2>para tu mac y claude code</h2>
+    <p class="nota">El código está en GitHub, cada uno con sus instrucciones.</p>
+    <div class="rejilla">
+      <article class="app"><h3>Ciudad de Claude</h3><p>Plugin para Claude Code: ves a Claude y a sus agentes trabajar en un edificio en pixel art, en directo, con los tokens que se van gastando.</p><div class="chips"><span>Mac</span><span>Claude Code</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/ciudad-de-claude" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>Kit de agentes</h3><p>Plugin para Claude Code: unos agentes hacen tus tareas de GitLab, cada uno en su copia del repo, y otros distintos las prueban antes de que lleguen a ti.</p><div class="chips"><span>Mac, Linux y WSL</span><span>Claude Code</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/kit-agentes" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>TikTok Rápido</h3><p>Grabas un vídeo normal y sale listo para TikTok: sin silencios ni tomas repetidas, en vertical, con subtítulos palabra a palabra y el volumen a −14 LUFS.</p><div class="chips"><span>Mac</span><span>En local</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/tiktok-rapido" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>Minority</h3><p>Maneja el Mac con las manos en el aire, como en Minority Report: el cursor con la palma, clic con una pinza y scroll con una V. Solo con la cámara.</p><div class="chips"><span>Mac</span><span>Experimento</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/minority" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>Mis Cuentas</h3><p>Cuánto te queda para gastar este mes, a qué ritmo vas y en qué se te va el dinero. Todo en tu Mac, sin nube ni cuentas.</p><div class="chips"><span>Mac</span><span>Sin nube</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/mis-cuentas" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>Vigilante del bono alquiler</h3><p>Te avisa en el Mac el día que se abre la ayuda al alquiler para jóvenes en Asturias, que se da por orden de llegada.</p><div class="chips"><span>Mac</span><span>Asturias</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/vigilante-bono-alquiler" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>AutoCAD por código</h3><p>Una casa en 3D desde un script de Python: sólidos para AutoCAD (AutoLISP y DXF), OBJ y un visor en el navegador.</p><div class="chips"><span>Python</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/autocad-por-codigo" rel="noopener">Instalar</a></div></article>
+      <article class="app"><h3>Utilidades para Mac</h3><p>OCR de PDFs escaneados sin internet, aligerar PDFs para que Google Drive los lea, colocar ventanas con un comando y un fondo animado.</p><div class="chips"><span>Mac</span></div><div class="botones"><a class="btn" href="https://github.com/criistii7/utilidades-mac" rel="noopener">Instalar</a></div></article>
+    </div>
+  </section>
+  <footer>
+    <div class="pie">
+      <img src="marca/logo-2-sobre-azul.svg" alt="ia.cristi">
+      <p>Cristian Petre · <a href="https://criistii7.github.io">criistii7.github.io</a> · <a href="https://www.tiktok.com/@ia.cristi">@ia.cristi</a>. Todo hecho con IA (Claude). Sin garantía: lo hice para mí y lo suelto tal cual. Código con licencia MIT.</p>
+    </div>
+  </footer>
+</main>
+</body>
+</html>

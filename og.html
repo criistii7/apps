@@ -1,0 +1,51 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face{font-family:"Marca";src:url("fuentes/Poppins-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+@font-face{font-family:"Marca";src:url("fuentes/Poppins-Medium.ttf") format("truetype");font-weight:500;font-display:swap}
+:root{--espacio:#1F1F1F;--orbita:#123456;--polvo:#EBD4C1;--supernova:#FE7525;--polvo-60:rgba(235,212,193,.62);--polvo-30:rgba(235,212,193,.3);--polvo-15:rgba(235,212,193,.15);--fuente:"Marca","Poppins","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html,body{margin:0}
+body{font:500 17px/1.55 var(--fuente);color:var(--polvo);background:linear-gradient(180deg,var(--espacio) 0%,#1a2734 55%,var(--orbita) 100%);background-color:var(--espacio);min-height:100vh}
+a{color:inherit}
+.envoltorio{max-width:1120px;margin:0 auto;padding:0 22px}
+.cabecera{position:relative;overflow:hidden;padding:26px 0 54px;background:radial-gradient(60% 70% at 94% 0%,rgba(254,117,37,.85) 0%,rgba(254,117,37,.36) 42%,rgba(254,117,37,0) 76%),radial-gradient(90% 90% at 0% 115%,rgba(18,52,86,1) 0%,rgba(18,52,86,.5) 45%,rgba(18,52,86,0) 80%),var(--espacio)}
+.grano{position:absolute;inset:0;background:url("marca/grano.png") 0 0/540px auto repeat;mix-blend-mode:overlay;opacity:.35;pointer-events:none}
+.cabecera .envoltorio{position:relative}
+.arriba{display:flex;justify-content:space-between;align-items:center;margin-bottom:44px}
+.pildora{display:inline-flex;align-items:center;height:38px;padding:0 18px;border-radius:19px;background:var(--orbita);color:var(--polvo);font:700 14px/1 var(--fuente);letter-spacing:.1em;text-transform:uppercase}
+.planeta{width:96px;height:auto}
+h1{font:700 clamp(42px,8.4vw,88px)/1.02 var(--fuente);letter-spacing:-.025em;margin:0 0 18px;max-width:920px}
+.clave{color:var(--supernova)}
+.entrada{font-size:clamp(17px,2.2vw,21px);max-width:740px;margin:0 0 16px;text-wrap:pretty}
+.cuenta{font:700 13.5px/1.5 var(--fuente);letter-spacing:.07em;text-transform:uppercase;color:var(--polvo-60);margin:0}
+section{padding:46px 0 6px}
+h2{font:700 clamp(27px,4vw,38px)/1.1 var(--fuente);letter-spacing:-.015em;margin:0 0 6px}
+.nota{margin:0 0 22px;color:var(--polvo-60)}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.app{display:flex;flex-direction:column;gap:12px;padding:22px 22px 20px;border-radius:22px;background:rgba(235,212,193,.055);box-shadow:inset 0 0 0 1.5px var(--polvo-15)}
+.app h3{font:700 23px/1.15 var(--fuente);margin:0;letter-spacing:-.01em}
+.app p{margin:0;flex:1;color:rgba(235,212,193,.86);font-size:16px;text-wrap:pretty}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:700 11px/1 var(--fuente);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:99px;background:rgba(18,52,86,.95);color:var(--polvo);box-shadow:inset 0 0 0 1px var(--polvo-15)}
+.botones{display:flex;gap:8px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:22px;font:700 15px/1 var(--fuente);text-decoration:none;background:var(--polvo);color:var(--espacio)}
+.btn.sec{background:transparent;color:var(--polvo);box-shadow:inset 0 0 0 1.5px var(--polvo-30)}
+.btn:hover{background:#f3e3d6}.btn.sec:hover{background:transparent;box-shadow:inset 0 0 0 1.5px var(--polvo-60)}
+footer{padding:46px 0 52px;margin-top:46px;border-top:1px solid var(--polvo-15)}
+.pie{display:flex;flex-wrap:wrap;gap:18px 28px;justify-content:space-between;align-items:center}
+.pie img{height:34px;width:auto}
+.pie p{margin:0;color:var(--polvo-60);font-size:15px;max-width:600px}
+.pie a{color:var(--polvo)}
+
+html,body{width:1200px;height:630px;overflow:hidden}
+body{background:radial-gradient(60% 80% at 96% 0%,rgba(254,117,37,.9) 0%,rgba(254,117,37,.4) 42%,rgba(254,117,37,0) 76%),radial-gradient(90% 100% at 0% 118%,rgba(18,52,86,1) 0%,rgba(18,52,86,.5) 45%,rgba(18,52,86,0) 80%),var(--espacio);position:relative}
+.o-pill{position:absolute;left:64px;top:56px} .o-pl{position:absolute;right:56px;top:46px;width:150px}
+.o-h1{position:absolute;left:64px;top:150px;font:700 112px/1.0 var(--fuente);letter-spacing:-.03em;margin:0;width:1000px}
+.o-sub{position:absolute;left:64px;top:410px;font:500 30px/1.35 var(--fuente);width:900px;color:var(--polvo)}
+.o-pie{position:absolute;left:64px;right:64px;bottom:44px;display:flex;justify-content:space-between;align-items:center}
+.o-pie img{height:40px} .o-pie span{font:700 24px/1 var(--fuente);letter-spacing:.02em}
+</style></head><body>
+<div class="grano"></div>
+<span class="pildora o-pill">Todo gratis</span><img class="o-pl" src="marca/isotipo-color.svg" alt="">
+<h1 class="o-h1">todas mis apps, <span class="clave">gratis</span></h1>
+<div class="o-sub">15 proyectos hechos con IA. Úsalos, cámbialos o cópialos.</div>
+<div class="o-pie"><img src="marca/logo-2-sobre-azul.svg" alt=""><span>criistii7.github.io/apps</span></div>
+</body></html>
